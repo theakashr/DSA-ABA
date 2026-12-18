@@ -39,6 +39,25 @@ All source files are located under `DSA-ABA-main/DSA-ABA-main/`.
 - `leftist_insert_merge.c` – Leftist tree insertion and merge
 - `Leftist_priority_queue.c` – Delete-min and priority queue implementation
 
+## Repository Structure
+
+```text
+DSA-ABA-main/DSA-ABA-main/
+├── 01-Stack-Queue/
+│   ├── P01-Infix-Postfix/
+│   └── P02-Circular-Queue/
+├── 02-Trees/
+│   ├── P01-Tree-Traversals/
+│   └── P02-Tree-Construction/
+├── 03-Threaded-Binary-Trees/
+│   ├── P01-Threaded-Tree-Insertion/
+│   └── P02-Threaded-Tree-Traversal/
+├── 04-Binary-Search-Trees/
+├── 05-Graphs-and-Traversals/
+├── 06-Hashing/
+└── 07-Leftist-trees/
+```
+
 ## How to Compile and Run
 
 Using `gcc`:

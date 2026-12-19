@@ -1,7 +1,0 @@
-# Compiled C binaries and object files
-*.exe
-*.o
-*.obj
-*.out
-*.pdb
-*.ilk
